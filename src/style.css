@@ -1,0 +1,117 @@
+*{
+    margin: 0px;
+    padding: 0px;
+} 
+
+.main-container{
+   width: 100%;
+   height: 580px;
+   background-color:   #8e6eb5; 
+ 
+  
+   
+ 
+}
+.task-app{
+    width: 500px;
+    height: 500px;
+   background-color: #2d1945;
+    position:absolute;
+    top: 50px;left: 400px;
+    border: 5px;
+   border-radius: 20px;
+
+    
+}
+.input-style{
+    width: 500px;
+    height: 120px;
+    background-color:  #2d1945;
+ border: 5px;
+   border-radius: 20px;
+   
+}
+.input{
+    width: 250px;
+    height: 50px;
+    border: 5px;
+    border-radius: 20px;
+    outline: none;
+    position: absolute;
+    top: 50px;left: 20px;
+    background-color:  #8e6eb5;
+color: white;
+    font-size: 16px;
+    text-align: center;
+    
+    
+}
+.name{
+  color: white;
+  text-align: center;
+}
+.input-but{
+    width: 80px;
+    height: 50px;
+    border: 2px;
+    border-radius: 20px;
+    position:absolute;
+    top: 50px;left: 240px;
+    background-color: white;
+    color: white;
+    font-size: 16px;
+    
+}
+.add-img{
+    height: 40px;
+    width: 40px;
+}
+.update-img{
+     height: 40px;
+    width: 40px;
+}
+
+.input::placeholder{
+    color: white;
+    padding: 15px;
+}
+
+.note-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #9a81ba;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin: 35px 35px;
+  color: white;
+ 
+ 
+  
+}
+
+
+.note-text {
+  flex-grow: 1;
+  font-size: 18px;
+}
+
+.note-actions {
+  display: flex;
+  gap: 10px;
+}
+
+
+.edit-but,
+.del-but {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+
+.edit-img,
+.del-img {
+  width: 20px;
+  height: 20px;
+}
