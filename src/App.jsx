@@ -19,7 +19,7 @@ const App = () => {
 
 const getData=async()=>{
   try {
-    const data=await axios.get('http://localhost:8080/home/note')
+    const data=await axios.get('https://taskmanager-backend-0jxd.onrender.com/home/note')
     setNotes(data.data.message)
     
   } catch (error) {
@@ -34,7 +34,7 @@ const PostData=async()=>{
           const data={
             title:titleref.current.value
           }
-          const addnote=await axios.post('http://localhost:8080/home/addnote',data,{
+          const addnote=await axios.post('https://taskmanager-backend-0jxd.onrender.com/home/addnote',data,{
             headers:{"Content-Type":"application/json"}
           })
         } catch (error) {
@@ -59,7 +59,7 @@ const putData=async()=>{
       title:titleref.current.value
     }
     
-    const editnote=await axios.put(`http://localhost:8080/home/updatenote/${findedId.current}`,data,{
+    const editnote=await axios.put(`https://taskmanager-backend-0jxd.onrender.com/home/updatenote/${findedId.current}`,data,{
       headers:{"Content-Type":"application/json"}
     })
     titleref.current.value=""
@@ -72,7 +72,7 @@ const putData=async()=>{
 }
 const deleteData=async(cur)=>{
     try {
-      const deletenote=await axios.delete(`http://localhost:8080/home/deletenote/${cur._id}`)
+      const deletenote=await axios.delete(`https://taskmanager-backend-0jxd.onrender.com/home/deletenote/${cur._id}`)
      
     } catch (error) {
        console.log('error from delete data')
